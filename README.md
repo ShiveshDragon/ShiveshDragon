@@ -1,4 +1,7 @@
 <div align="center">
+  <img src="./download(2).gif" width="100%" />
+</div>
+<div align="center">
 
 ### `QUANTUM.EXE — INITIALIZING...`
 

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="download (2).gif" width="100%" />
+  <img src="download (2).gif" width="100%" >
 </div>
 <div align="center">
 
@@ -13,9 +13,8 @@
 
 ## `01 // ABOUT ME`
 
-Hey there! I'm **Shivesh**, a 3rd Year Computer Science undergraduate at IIIT Kottayam, fascinated by quantum computing, quantum algorithms and the mathematics behind it.
-
-I currently enjoy exploring how quantum information, algorithms and cryptography can shape the future of computing.
+Hey there! I'm **Shivesh Raja**, a 3rd Year Computer Science undergraduate at IIIT Kottayam.
+I currently enjoy exploring  quantum computing, algorithms and cryptography .
 
 - ⚛️ Exploring quantum algorithms and quantum information.
 - 🔬 Experimenting with quantum circuits and QKD simulations.

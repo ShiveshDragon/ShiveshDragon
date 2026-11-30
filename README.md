@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="download (2).gif" width="100%" >
+  <img src="download (2).gif" width="100%" height="85%" >
 </div>
 <div align="center">
 

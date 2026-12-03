@@ -61,13 +61,9 @@ A simulation-based research project integrating E91 entanglement-based Quantum K
 
 ## `04 // GITHUB STAT SHEET`
 
-<div align="left">
-  <img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShiveshDragon&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=8BE9FD&text_color=C9D1D9" />
-</div>
-
 [![Shivesh Raja's GitHub Stats](https://github-stats-extended.vercel.app/api?username=ShiveshDragon&rank_icon=github&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=ShiveshDragon&rank_icon=github&show_icons=true&include_all_commits=true&theme=tokyonight)
 
-
+[![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=ShiveshDragon&langs_count=4&theme=tokyonight)](https://github-stats-extended.vercel.app/api/top-langs?username=ShiveshDragon&langs_count=4&theme=tokyonight)
 
 
 

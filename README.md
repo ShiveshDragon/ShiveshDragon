@@ -27,7 +27,7 @@ I currently enjoy exploring  quantum computing, algorithms and cryptography .
 
 A simulation-based research project integrating E91 entanglement-based Quantum Key Distribution (QKD) with secure federated learning, exploring quantum-secured communication, cryptographic authentication and privacy-preserving distributed machine learning.
 
-[![Explore Project](https://img.shields.io/badge/Explore_Project-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](YOUR_REPOSITORY_LINK)
+[![Explore Project](https://img.shields.io/badge/Explore_Project-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShiveshDragon/quantum-secure-federated-learning)
 
 
 ## `03 // TECH STACK`

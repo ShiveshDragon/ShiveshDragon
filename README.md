@@ -31,7 +31,6 @@ A simulation-based research project integrating E91 entanglement-based Quantum K
 
 
 ## `03 // TECH STACK`
-
 <div align="center">
 
 ### 💻 Programming Languages
@@ -56,9 +55,6 @@ A simulation-based research project integrating E91 entanglement-based Quantum K
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
 
 </div>
-
-
-
 ## `04 // GITHUB STAT SHEET`
 
 <div align="center">

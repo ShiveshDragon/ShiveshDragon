@@ -55,7 +55,8 @@ A simulation-based research project integrating E91 entanglement-based Quantum K
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
 
 </div>
-## `04 // GITHUB STAT SHEET`
+
+## `04 // GIT STAT SHEET`
 
 <div align="center">
   <img width="48%" src="https://github-stats-extended.vercel.app/api?username=ShiveshDragon&rank_icon=github&show_icons=true&include_all_commits=true&theme=tokyonight" />

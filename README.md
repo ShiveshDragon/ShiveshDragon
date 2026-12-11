@@ -17,8 +17,7 @@ Hey there! I'm **Shivesh Raja**, a 3rd Year Computer Science undergraduate at II
 I currently enjoy exploring  quantum computing, algorithms and cryptography .
 
 - ⚛️ Exploring quantum algorithms and quantum information.
-- 🔬 Experimenting with quantum circuits and QKD simulations.
-- 🧮 Interested in linear algebra, probability and mathematical foundations.
+- 🔬 Experimenting with quantum circuits.
 - 🌌 Exploring quantum software and open-source contributions.
 <p align="center">
   <picture>

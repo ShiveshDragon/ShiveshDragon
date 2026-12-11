@@ -20,6 +20,19 @@ I currently enjoy exploring  quantum computing, algorithms and cryptography .
 - 🔬 Experimenting with quantum circuits and QKD simulations.
 - 🧮 Interested in linear algebra, probability and mathematical foundations.
 - 🌌 Exploring quantum software and open-source contributions.
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/ShiveshDragon/ShiveshDragon/output/tetris-contribution-graph-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/ShiveshDragon/ShiveshDragon/output/tetris-contribution-graph.svg">
+    <img
+      alt="Tetris Contribution Graph"
+      src="https://raw.githubusercontent.com/ShiveshDragon/ShiveshDragon/output/tetris-contribution-graph.svg">
+  </picture>
+</p>
 
 ## `QUANTUM PROJECTS`
 
@@ -81,19 +94,7 @@ A simulation-based research project integrating E91 entanglement-based Quantum K
 <p align="center">
   <i>Open to collaborations, research opportunities and interesting conversations.</i>
 </p>
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/ShiveshDragon/ShiveshDragon/output/tetris-contribution-graph-dark.svg">
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/ShiveshDragon/ShiveshDragon/output/tetris-contribution-graph.svg">
-    <img
-      alt="Tetris Contribution Graph"
-      src="https://raw.githubusercontent.com/ShiveshDragon/ShiveshDragon/output/tetris-contribution-graph.svg">
-  </picture>
-</p>
+
 
 
 

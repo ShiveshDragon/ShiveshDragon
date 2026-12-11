@@ -11,7 +11,7 @@
 
 </div>
 
-## `01 // ABOUT ME`
+## `ABOUT ME`
 
 Hey there! I'm **Shivesh Raja**, a 3rd Year Computer Science undergraduate at IIIT Kottayam.
 I currently enjoy exploring  quantum computing, algorithms and cryptography .
@@ -21,7 +21,7 @@ I currently enjoy exploring  quantum computing, algorithms and cryptography .
 - 🧮 Interested in linear algebra, probability and mathematical foundations.
 - 🌌 Exploring quantum software and open-source contributions.
 
-## `02 // QUANTUM PROJECTS`
+## `QUANTUM PROJECTS`
 
 **⚛️ Quantum-Secured Federated Learning for IoT Networks**
 
@@ -30,7 +30,7 @@ A simulation-based research project integrating E91 entanglement-based Quantum K
 [![Explore Project](https://img.shields.io/badge/Explore_Project-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShiveshDragon/quantum-secure-federated-learning)
 
 
-## `03 // TECH STACK`
+## `TECH STACK`
 <div align="center">
 
 ### 💻 Programming Languages
@@ -56,7 +56,7 @@ A simulation-based research project integrating E91 entanglement-based Quantum K
 
 </div>
 
-## `04 // GIT STAT SHEET`
+## `GIT STAT SHEET`
 
 <div align="center">
   <img width="48%" src="https://github-stats-extended.vercel.app/api?username=ShiveshDragon&rank_icon=github&show_icons=true&include_all_commits=true&theme=tokyonight" />

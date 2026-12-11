@@ -64,6 +64,23 @@ A simulation-based research project integrating E91 entanglement-based Quantum K
   <img width="42%" src="https://github-stats-extended.vercel.app/api/top-langs?username=ShiveshDragon&layout=compact&langs_count=4&theme=tokyonight" />
 </div>
 
+## `LET'S CONNECT`
+
+<p align="center">
+  <a href="mailto:shivesht24bcs0281@iiitkottayam.ac.in">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/shivesh-raja-t/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/ShiveshDragon">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Open to collaborations, research opportunities and interesting conversations.</i>
+</p>
 <p align="center">
   <picture>
     <source

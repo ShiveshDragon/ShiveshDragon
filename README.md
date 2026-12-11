@@ -56,7 +56,7 @@ A simulation-based research project integrating E91 entanglement-based Quantum K
 
 </div>
 
-## `GIT STAT SHEET`
+## `GIT STATS`
 
 <div align="center">
   <img width="48%" src="https://github-stats-extended.vercel.app/api?username=ShiveshDragon&rank_icon=github&show_icons=true&include_all_commits=true&theme=tokyonight" />

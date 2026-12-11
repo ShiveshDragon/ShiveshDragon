@@ -64,5 +64,19 @@ A simulation-based research project integrating E91 entanglement-based Quantum K
   <img width="42%" src="https://github-stats-extended.vercel.app/api/top-langs?username=ShiveshDragon&layout=compact&langs_count=4&theme=tokyonight" />
 </div>
 
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/ShiveshDragon/ShiveshDragon/output/tetris-contribution-graph-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/ShiveshDragon/ShiveshDragon/output/tetris-contribution-graph.svg">
+    <img
+      alt="Tetris Contribution Graph"
+      src="https://raw.githubusercontent.com/ShiveshDragon/ShiveshDragon/output/tetris-contribution-graph.svg">
+  </picture>
+</p>
+
 
 

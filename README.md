@@ -14,7 +14,7 @@
 ## `ABOUT ME`
 
 Hey there! I'm **Shivesh Raja**, a 3rd Year Computer Science undergraduate at IIIT Kottayam.
-I currently enjoy exploring  quantum computing, algorithms and cryptography .
+I currently enjoy exploring quantum computing and its applications.
 
 - ⚛️ Exploring quantum algorithms and quantum information.
 - 🔬 Experimenting with quantum circuits.
